@@ -38,7 +38,10 @@ yarn-error.log*
 
 # local sqlite data
 /data/
+/recordings/
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
