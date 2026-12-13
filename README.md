@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RM Wealth — Synchronized Crypto Derivatives & Double-Entry Portfolio Platform
 
-## Getting Started
+RM Wealth is a full-stack crypto futures & perpetual trading simulation platform powered by real-world live Binance market streams, TradingView Lightweight Charts, GSAP animations, and an ACID double-entry ledger engine.
 
-First, run the development server:
+## Highlights
+- **Synchronized Live Market Engine (`17 Pairs`):** Single authoritative WebSocket + REST ring-buffered feed (`BTC, ETH, SOL, XRP, BNB, DOGE, LINK, TRX, ADA, LTC, FIL, BCH, DOT, ZEC, DASH, SHIB, YFI`) with automatic Binance Vision cloud fallback.
+- **Double-Entry ACID Ledger:** Immutable `ledger_entries` across `SPOT`, `FUTURES`, and `PERPETUAL` sub-wallets with automated wallet-vs-ledger reconciliation (`reconcileAllWallets()`).
+- **Pro Trading Terminals (`/Futures` & `/Market_Data`):** Live candlestick charts (`1m`–`1d`), cumulative depth curves, L2 order book, `Limit / Market / Stop-Limit / TP-SL` orders (`1x–125x` leverage), real-time unrealized PnL, and liquidation engine.
+- **Transparent Cashier & Operations Console (`/Admin`):** `0%` deposits/converts, flat `1.00 USDT` withdrawal simulation, non-freezing account policy, strict KYC duplicate-document checks, and real-time telemetry.
+- **High-Traffic Ready:** O(1) upstream WebSocket pub/sub multiplexer, token-bucket rate limits, TTL caches, and Docker Compose (`Nginx + Node cluster + PostgreSQL 16 + Redis 7`) configuration.
 
+## Quick Start
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev       # Unified Next.js + WebSocket server at http://localhost:3000
+npm run build     # Production Next.js build
+npm start         # Production unified server
+npm run load-test # HTTP burst + 50-client WS fan-out + ACID concurrency test
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Demo Credentials
+- **Trader:** `demo@rmwealth.com` / `Demo@12345`
+- **Admin:** `admin@rmwealth.com` / `Admin@12345`

@@ -1,0 +1,16 @@
+{
+  "name": "RM Wealth",
+  "short_name": "RM Wealth",
+  "description": "Synchronized Crypto Derivatives & Double-Entry Portfolio Platform",
+  "start_url": "/Home",
+  "display": "standalone",
+  "background_color": "#06060C",
+  "theme_color": "#8B5CF6",
+  "icons": [
+    {
+      "src": "/rm-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

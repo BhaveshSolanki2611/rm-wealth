@@ -2,25 +2,47 @@
   "name": "rm-wealth",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
-    "dev": "next dev",
+    "dev": "tsx server.ts",
+    "dev:next": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "tsx server.ts --prod",
+    "lint": "eslint",
+    "seed": "tsx src/lib/seed-cli.ts",
+    "load-test": "tsx scripts/load-test.ts"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^15.0.2",
+    "gsap": "^3.15.1",
+    "ioredis": "^6.1.1",
+    "jose": "^6.3.1",
+    "lightweight-charts": "^5.4.0",
+    "lucide-react": "^1.91.0",
     "next": "16.5.1",
+    "pg": "^8.23.1",
+    "qrcode.react": "^4.2.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/ws": "^8.18.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }
